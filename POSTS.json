@@ -1,12 +1,8 @@
-[
-  "https://x.com/fanyang1256563/status/2130912989012492529",
-  "https://x.com/fanyang1256563/status/2130914124343419280",
-  "https://x.com/fanyang1256563/status/2130917372089516231",
-  "https://x.com/fanyang1256563/status/2130917708325925063"
-]
-
-
-
-
-
-
+{
+  "posts": [
+    "https://x.com/fanyang1256563/status/2130912989012492529",
+    "https://x.com/fanyang1256563/status/2130914124343419280",
+    "https://x.com/fanyang1256563/status/2130917372089516231",
+    "https://x.com/fanyang1256563/status/2130917708325925063"
+  ]
+}
